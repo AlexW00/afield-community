@@ -23,7 +23,7 @@ Afield limits what agents receive:
 - A site blocklist, on by default, keeps agents away from banking and payment sites, password managers and Apple account pages. You can edit it, and you can limit each agent to chosen profiles and sites.
 - The extension hides the values of passwords, one-time codes, card numbers and similar fields before anything leaves the page. Agents cannot type into those fields; you fill them yourself, for example with AutoFill.
 - Afield removes tokens, codes and keys from page addresses it returns.
-- Stop, in the menu bar, the Safari toolbar or on the page, ends an agent's access at once.
+- Stop, in the menu bar, the Safari toolbar or on the page, halts an agent at once and takes back its tabs. Removing an agent revokes its access.
 
 ## What Afield stores on your Mac
 
@@ -36,7 +36,7 @@ Afield keeps the following in its app container and in your Keychain, on your Ma
 
 Afield does not save page content, screenshots or form values. Notifications, for example when an agent asks you to sign in, are created on your Mac and do not pass through a server.
 
-Removing an agent deletes its token. Uninstalling Afield removes its app container; Keychain items can be removed in Keychain Access.
+Removing an agent deletes its token. Moving Afield to the Trash leaves its data on your Mac. To remove everything, delete Afield's folders in ~/Library/Containers and ~/Library/Group Containers. Keychain items can be removed in Keychain Access.
 
 ## Purchases
 
