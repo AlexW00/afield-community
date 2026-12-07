@@ -18,7 +18,7 @@ When a connected agent asks, Afield reads from the tabs it may use and passes th
 
 Afield limits what agents receive:
 
-- Agents work in their own tabs. By default they can also use your tabs, and each use is shown on the page. You can require your approval for each of your tabs in Settings.
+- Agents work in their own tabs. To use one of your tabs, an agent asks you first, and each use is shown on the page. You can turn asking off in Settings › General.
 - Private windows are always off limits.
 - A site blocklist, on by default, keeps agents away from banking and payment sites, password managers and Apple account pages. You can edit it, and you can limit each agent to chosen profiles and sites.
 - The extension hides the values of passwords, one-time codes, card numbers and similar fields before anything leaves the page. Agents cannot type into those fields; you fill them yourself, for example with AutoFill.
