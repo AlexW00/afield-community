@@ -23,7 +23,7 @@ Afield limits what agents receive:
 - A site blocklist, on by default, keeps agents away from banking and payment sites, password managers and Apple account pages. You can edit it, and you can limit each agent to chosen profiles and sites.
 - The extension hides the values of passwords, one-time codes, card numbers and similar fields before anything leaves the page. Agents cannot type into those fields; you fill them yourself, for example with AutoFill.
 - Afield removes tokens, codes and keys from page addresses it returns.
-- Stop, in the menu bar, the Safari toolbar or on the page, halts an agent at once and takes back its tabs. Removing an agent revokes its access.
+- Stop, in the menu bar, the Safari toolbar or on the page, halts an agent at once and takes back its tabs. The agent needs your OK to get them back. Removing an agent revokes its access.
 
 ## What Afield stores on your Mac
 
