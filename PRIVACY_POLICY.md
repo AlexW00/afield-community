@@ -42,7 +42,7 @@ Removing an agent deletes its token. Moving Afield to the Trash leaves its data 
 
 ### Updates
 
-This version connects to the internet for one thing only: to look for updates. It asks this website, which passes the request on to GitHub. From there it fetches a small file, and the update itself if there is one to install. It sends no page content and nothing about your agents. As with any request, the servers that deliver it see your IP address and the app's version.
+This version connects to the internet for one thing only: to look for updates, once a day. It asks this website, which passes the request on to GitHub. From there it fetches a small file, and the update itself if there is one to install. It sends no page content and nothing about your agents. As with any request, the servers that deliver it see your IP address and the app's version. You can switch the check off in Settings › About.
 
 ### Trial and licence
 
