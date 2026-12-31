@@ -2,7 +2,9 @@
 
 Afield lets AI agents on your Mac use your real Safari: your tabs, your sign-ins, your profiles. It is a menu-bar app with a Safari extension. Agents connect to it over the Model Context Protocol (MCP) on your own Mac, and each agent gets its own tabs, marked on the page, that you can stop at any time.
 
-Afield is being prepared for its first release on the Mac App Store, for macOS 26 and later with Safari 26 and later.
+Afield is available at [afield.weichart.de](https://afield.weichart.de). A version for the Mac App Store is in review.
+
+It needs macOS 26 or later and Safari 26 or later.
 
 ## Support and feedback
 
