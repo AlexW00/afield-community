@@ -1,14 +1,14 @@
 # Afield Privacy Policy
 
-**Last updated: December 7, 2026**
+**Last updated: December 31, 2026**
 
-Afield is a Mac menu-bar app with a Safari extension. It lets AI agents that you connect use Safari on your Mac. It is developed by Alexander Weichart ("I", "me").
+Afield is a Mac menu-bar app with a Safari extension. It lets AI agents that you connect use Safari on your Mac. It is made by Alexander Weichart, Osaka, Japan ("I", "me"). I am the controller of the data described here.
 
-**In short:** Afield does not collect your data. It has no account, no analytics, no telemetry and no server of mine. Everything Afield stores stays on your Mac. Page content goes only to the agents you choose to connect, and from there to whatever service runs that agent.
+**In short:** The app does not collect your data. It has no account, no analytics and no telemetry. Everything it stores stays on your Mac. Page content goes only to the agents you choose to connect, and from there to whatever service runs that agent. I learn who you are only if you buy Afield on this website or write to me.
 
 ## How Afield works
 
-Afield runs a small server that listens only on your Mac's loopback address (127.0.0.1). Other computers on your network cannot reach it. An agent can use it only with an access token that you create in Afield. The Safari extension carries the agent's requests to Safari and returns the results to the app. Afield itself does not connect to the internet.
+Afield runs a small server that listens only on your Mac's loopback address (127.0.0.1). Other computers on your network cannot reach it. An agent can use it only with an access token that you create in Afield. The Safari extension carries the agent's requests to Safari and returns the results to the app.
 
 ## What agents can see
 
@@ -38,9 +38,45 @@ Afield does not save page content, screenshots or form values. Notifications, fo
 
 Removing an agent deletes its token. Moving Afield to the Trash leaves its data on your Mac. To remove everything, delete Afield's folders in ~/Library/Containers and ~/Library/Group Containers. Keychain items can be removed in Keychain Access.
 
-## Purchases
+## The version from this website
 
-Afield is sold through the Mac App Store. Apple handles payment under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). I receive only the aggregated sales reports Apple provides to developers, not your payment details.
+### Updates
+
+This version connects to the internet for one thing only: to look for updates. It asks this website, which passes the request on to GitHub. From there it fetches a small file, and the update itself if there is one to install. It sends no page content and nothing about your agents. As with any request, the servers that deliver it see your IP address and the app's version.
+
+### Trial and licence
+
+Afield counts how many calls of the trial are used, and keeps your licence key if you enter one. Both stay on your Mac. The key is checked there, without a connection, and I can't see where or how often it is used.
+
+### When you buy it
+
+Paddle sells this version as reseller and merchant of record. Paddle takes your payment and holds your payment, billing and tax details as a controller of its own, under [Paddle's Privacy Policy](https://www.paddle.com/legal/privacy). I never see your card or bank details.
+
+After a purchase, Paddle tells my licence server about the order. The server keeps:
+
+- your email address and Paddle's customer number
+- the order number, what you bought and when
+- the licence key it gave you
+- a refund or chargeback, if there is one
+- the scrambled code of the page you bought on
+
+The server sends the key to your email address. I can also see your order in Paddle's seller account, with the details Paddle shows a seller, such as your name, country and the amount.
+
+To show you the key right after paying, the page for buying makes a random code. It stays in that browser tab until you close it. Paddle and the licence server get only a scrambled form of it with your order. With the code, the page can fetch your key for 30 minutes.
+
+The email with your key has a link that opens Afield with it. The key stands behind the # of that link, so your browser does not send it to this website.
+
+If you lose your key, you can have it sent again to the address of your order. The server uses the address you type only to find the order. It keeps that address for about a minute, until the email is out. To stop misuse, the server also counts requests per address and per IP address for about a day, with a scrambled value instead of the address.
+
+After a refund or chargeback, the number of the key goes into a list of blocked keys that ships with the app. The list holds only numbers, no names and no addresses.
+
+## The version from the Mac App Store
+
+This version opens no connections of its own to the internet. It has no trial and no licence key. Apple handles payment and updates under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). I receive only the aggregated sales reports Apple provides to developers, not your payment details.
+
+## This website
+
+This website sets no cookies and has no analytics. It loads nothing from other companies, with one exception: when you click Buy on the page for buying, the payment form and its script come from Paddle. Paddle then sees your IP address and may set cookies of its own in that form. Cloudflare hosts this website and sees your IP address in order to deliver the page.
 
 ## Email support and public discussions
 
@@ -50,11 +86,43 @@ If you test Afield through TestFlight, Apple may share the feedback, screenshots
 
 [Afield's GitHub Discussions](https://github.com/AlexW00/afield-community/discussions) are public. Posts, comments, and account information you share there can be seen by others and are processed by GitHub under [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Do not post tokens or private page content. Opening an external link lets that service process ordinary web-request information, such as your IP address, under its policy. Afield does not automatically attach logs or diagnostics to support messages.
 
+## Why, and on what legal basis under the GDPR
+
+- **Order, email address, key:** to deliver your key, send it again and handle refunds. The contract with you, Art. 6(1)(b)
+- **IP address on the website and in the update check:** to deliver pages and updates safely. Legitimate interest, Art. 6(1)(f)
+- **Request counts when a key is sent again:** to stop misuse. Legitimate interest, Art. 6(1)(f)
+- **Support email:** to answer you. The contract with you or legitimate interest, Art. 6(1)(b) and (f)
+- **Records the law requires:** accounts and tax. Legal obligation, Art. 6(1)(c)
+
+I don't sell your data, don't use it for advertising and send no newsletter.
+
+## Who receives it
+
+- [Paddle](https://www.paddle.com/legal/privacy): checkout, payment, tax, invoices and refunds, as merchant of record
+- [Cloudflare](https://www.cloudflare.com/privacypolicy/): hosts the website, the licence server and its database, and sends the email with your key
+- [GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement): hosts the app's downloads and updates, and the public discussions
+- [Fastmail](https://www.fastmail.com/policies/privacy/): hosts support email
+
+Nobody else, unless the law makes me hand something over.
+
+## How long
+
+- Order, email address and key: for as long as Afield is sold, so that you can always get your key again. Ask me and I'll remove your email address and customer number sooner. Backups lose them within 30 days, and I can't send your key again afterwards. The key and the bare order stay, so that the key is never given to someone else.
+- The server's copy of Paddle's messages and of the emails it sent: 30 days.
+- The address you type to get a key again: about a minute. Request counts: about a day.
+- Support email: for as long as support or the law needs it.
+
+## Where and how safely
+
+I work in Japan. The providers above also process data in other countries, among them the United States. The European Union and the United Kingdom recognise Japan's data protection as adequate. For other transfers the providers rely on the safeguards named in their policies, such as standard contractual clauses.
+
+Connections to this website and to the licence server are encrypted. The licence server holds no payment details, and its logs contain no email address and no key. Only I have access to the server and to the seller account.
+
 ## Your choices and rights
 
 You decide which agents to connect, which profiles and sites each may use, and which safeguards are on. You can remove an agent or stop it at any time.
 
-For questions or requests concerning support correspondence or information I hold, contact me below. Depending on your location, you may have rights to access, correct, delete, restrict, object to, or receive a copy of personal information, and to complain to your local data protection authority. Afield's local data is on your Mac, and I cannot access it. Information processed by agent providers, Apple, Fastmail or GitHub is subject to their own policies.
+For questions or requests concerning your order, support correspondence or other information I hold, contact me below. Depending on your location, you may have rights to access, correct, delete, restrict, object to, or receive a copy of personal information, and to complain to your local data protection authority. Afield's local data is on your Mac, and I cannot access it. Information processed by agent providers, Apple, Paddle, Cloudflare, Fastmail or GitHub is subject to their own policies.
 
 ## Children
 
@@ -62,7 +130,7 @@ Afield does not include advertising or knowingly request children's personal inf
 
 ## Changes and contact
 
-Updates to this policy will be posted here with a revised date.
+Updates to this policy will be posted here with a revised date. If a change matters to buyers, I'll say so on this website.
 
 **Alexander Weichart**  
 Email: [afield@weichart.de](mailto:afield@weichart.de)
